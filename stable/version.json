@@ -1,0 +1,6 @@
+{
+    "version": "1.4.6",
+    "notes": "Cresono Studio Pro v1.4.6\n\n- Fixed DAW crash when toggling tracks between Stereo and Mono with active filters\n- Fixed Enhance AI engine integration in production builds\n- Rebuilt all 14 Cresono VST3 plugins\n- Improved plugin chain stability and buffer management",
+    "download_url": "https://github.com/amiramir1793258-hash/cresono-studio-releases/releases/download/v1.4.6/CresonoStudioPro_Setup_v1.4.6.exe",
+    "sha256": "2A237A22E21B285DFD782F240E2DF37933C3F2DAF4070289642D1979A3AA41DD"
+}
